@@ -15,5 +15,5 @@ This project computes a description of the entries in a dataset of grassroots in
 
 Spatial analysis of the data shows variation, but does not necessarily point to regional specialization. The highest number of solutions is found in agritech for all regions save Middle Africa, where green/energy/climate solutions are even more numerous. We observe some regional specificities: green- and healthtech in East and Middle Africa; fintech in the North; edtech in the West; manufacturing in the East and South.
 
-![region-radar-diagrams](https://github.com/user-attachments/assets/70c6f151-5322-4cde-9ad5-196bf0989824)](https://public.flourish.studio/visualisation/21563480/)
+[![region-radar-diagrams](https://github.com/user-attachments/assets/70c6f151-5322-4cde-9ad5-196bf0989824)](https://public.flourish.studio/visualisation/21563480/)
 
