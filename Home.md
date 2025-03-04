@@ -1,0 +1,1 @@
+This project computes a description of the entries in a dataset of grassroots innovations mapped on the African continent. The description consists of a 10-dimensional vector of scores from 0 to 4 and a text comment. Descriptions can then be navigated through an interactive visualization.
