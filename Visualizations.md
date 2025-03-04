@@ -8,4 +8,12 @@ This project computes a description of the entries in a dataset of grassroots in
 
 [This image](https://public.flourish.studio/visualisation/21402239/) overlays the distribution of grassroots innovation efforts in Africa, as described above, with that of the circa 40,000 startups that Timbuktoo plans to incubate (in the first stage, that of pre-incubation). To facilitate the comparison between the two distributions across their different scales, we normalized them by imposing that the highest number in the Timbuktoo pipeline (fintech) be equal to that of the SDG Commons solutions dataset (agritech). The image shows that the solutions are much more concentrated in few categories (agritech, greentech, healthtech), whereas the planned Timbuktoo pipeline is more symmetrical.
 
-[![radar-diagrams-overlayed](https://github.com/user-attachments/assets/b41a7833-c14f-47f6-846f-318aacaa8d87)](https://public.flourish.studio/visualisation/21402239/)
+[![radar-diagrams-overlayed](https://github.com/user-attachments/assets/162e458e-e675-415a-be2a-53c569b65dab)](https://public.flourish.studio/visualisation/21402239/)
+
+
+# Regional specialization
+
+Spatial analysis of the data shows variation, but does not necessarily point to regional specialization. The highest number of solutions is found in agritech for all regions save Middle Africa, where green/energy/climate solutions are even more numerous. We observe some regional specificities: green- and healthtech in East and Middle Africa; fintech in the North; edtech in the West; manufacturing in the East and South.
+
+![region-radar-diagrams](https://github.com/user-attachments/assets/70c6f151-5322-4cde-9ad5-196bf0989824)](https://public.flourish.studio/visualisation/21563480/)
+
