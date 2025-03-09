@@ -6,7 +6,7 @@ This project computes a description of the entries in a dataset of grassroots in
 
 # Grassroots innovation in Africa vs. Timbuktoo startups pipeline
 
-[This image](https://public.flourish.studio/visualisation/21402239/) overlays the distribution of grassroots innovation efforts in Africa, as described above, with that of the circa 40,000 startups that Timbuktoo plans to incubate (in the first stage, that of pre-incubation). To facilitate the comparison between the two distributions across their different scales, we normalized them by imposing that the highest number in the Timbuktoo pipeline (fintech) be equal to that of the SDG Commons solutions dataset (agritech). The image shows that the solutions are much more concentrated in few categories (agritech, greentech, healthtech), whereas the planned Timbuktoo pipeline is more symmetrical.
+[This interactive visualization](https://public.flourish.studio/visualisation/21402239/) overlays the distribution of grassroots innovation efforts in Africa, as described above, with that of the about 40,000 startups that Timbuktoo plans to incubate (in the first stage, that of pre-incubation). To facilitate the comparison between the two distributions across their different scales, we normalized them by imposing that the highest number in the Timbuktoo pipeline (fintech) be equal to that of the SDG Commons solutions dataset (agritech). The image shows that the solutions are much more concentrated in few categories (agritech, greentech, healthtech), whereas the planned Timbuktoo pipeline is more symmetrical.
 
 [![radar-diagrams-overlayed](https://github.com/user-attachments/assets/162e458e-e675-415a-be2a-53c569b65dab)](https://public.flourish.studio/visualisation/21402239/)
 
