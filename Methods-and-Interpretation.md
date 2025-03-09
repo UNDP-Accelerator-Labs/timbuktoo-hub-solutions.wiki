@@ -1,3 +1,5 @@
+# Methods
+
 The method we followed consists of a quantitative analysis meant to generate long lists of grassroots innovations classified according to (exogenous) thematic areas. These areas are meant to mirror the mission of [Timbuktoo](https://www.undp.org/africa/projects/timbuktoo), an initiative by the United Nations Development programme meant to incubate African startups. To this end, Timbuktoo has planned to launch eleven hubs, each dedicated to a specific economic sector, from agriculture to logistics, from mining to the creative sector. 
 
 Innovations in those lists were then examined qualitatively to detect patterns. By "pattern" we mean here either that multiple innovators were independently addressing the same need, or that multiple innovators (such as "clean cooking") were independently deploying the same technological strategy (such as "connect a machine to a solar panel for off-grid use").
@@ -19,6 +21,12 @@ This work produces an interactive visualization, through which you can explore t
 
 * Next, we went through 108 solutions for each of the two sectors in the analysis. We removed false positives, replacing them wih extra solutions from the respective long lists until we reached the number of 108. We encountered about 30 false positives in agri-tech and 6 in green/climate/energy.
 * We also tried to detect patterns in the sense mentioned above. For each pattern, we created a board on the SDG Commons.
-* In some cases, we encountered clearly defined technological tropes, like biodigesters and dryers. In these cases we searched the SDG Commons for the appropriate search terms in both English and French, and were able to identify some false negatives and add them to long list board. The two long list boards also provided false negatives from one another: solutions that had been assigned to `green/climate/energy`, but could as well have been assigned to `agri-tech` and viceversa (recall that the LLM had been instructed to assign the maximal proximity score 4 to *at most one* of the hubs' descriptions. When a solution was a very good fit for two or more, the LLM had to downscore it all but one of them). These were 31 for `green/climate/energy` and 104 for `agri-tech`, leading to grand totals of 383 and 783 respectively.
+* In some cases, we encountered clearly defined technological tropes, like biodigesters and dryers. In these cases we searched the SDG Commons for the appropriate search terms in both English and French, and were able to identify some false negatives and add them to long list board. The two long list boards also provided false negatives from one another: solutions that had been assigned to `green/climate/energy`, but could as well have been assigned to `agri-tech` and viceversa (recall that the LLM had been instructed to assign the maximal proximity score 4 to *at most one* of the hubs' descriptions. When a solution was a very good fit for two or more hubs' description, the LLM had to downscore it for all but one of them). These were 31 for `green/climate/energy` and 104 for `agri-tech`, leading to grand totals of 383 and 783 respectively.
 * We conclude that the LLM's scoring is affected by both false positive- and false negative errors. Despite limitations, it was a useful device to algorithmically generate a long list of solutions on which to base our qualitative analysis.
 * The correlation coefficient between the proximity scores of solutions to `agri-tech` and those to `green/climate/energy` is about 0.01. This suggests that the high number of false negatives was *not* caused by the restriction we placed on the LLM that it only assign score equal to 4 to one of the sectors – a more fundamental misalignment seems at work. Hence, we recommend taking these results with a higher-than-usual degree of caution.
+
+# Interpretation
+
+We interpret our results as follows.
+
+* The breakdown of the solutions mapped in Africa 
