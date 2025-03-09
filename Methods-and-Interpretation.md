@@ -2,7 +2,7 @@
 
 The method we followed consists of a quantitative analysis meant to generate long lists of grassroots innovations classified according to (exogenous) thematic areas. These areas are meant to mirror the mission of [Timbuktoo](https://www.undp.org/africa/projects/timbuktoo), an initiative by the United Nations Development programme meant to incubate African startups. To this end, Timbuktoo has planned to launch eleven hubs, each dedicated to a specific economic sector, from agriculture to logistics, from mining to the creative sector. 
 
-Innovations in those lists were then examined qualitatively to detect patterns. By "pattern" we mean here either that multiple innovators were independently addressing the same need, or that multiple innovators (such as "clean cooking") were independently deploying the same technological strategy (such as "connect a machine to a solar panel for off-grid use").
+Innovations in those lists were then examined qualitatively to detect patterns. By "pattern" we mean here either that multiple innovators were independently addressing the same need (such as "clean cooking"), or that multiple innovators  were independently deploying the same technological strategy (such as "connect a machine to a solar panel for off-grid use").
 
 ## Quantitative analysis to get to a thematically coherent long list of solutions
 
